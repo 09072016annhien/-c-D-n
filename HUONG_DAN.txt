@@ -1,0 +1,13 @@
+TẠO FILE APK
+Cách 1 (máy tính): mở thư mục SanLich bằng Android Studio > Build > Build APK(s).
+Cách 2 (không cần cài gì): tạo repo GitHub, tải toàn bộ nội dung thư mục này lên
+(gồm cả thư mục ẩn .github), vào tab Actions, chờ chạy xong, tải SanLich-apk.
+
+CÀI ĐẶT
+1. Cài APK, mở app, cho phép gửi thông báo.
+2. Bấm "Cấp quyền đọc thông báo" và bật Săn Lịch.
+   Android 13 trở lên nếu bị chặn: Cài đặt > Ứng dụng > Săn Lịch > dấu 3 chấm
+   > Cho phép cài đặt bị hạn chế.
+3. Nhập từ khoá, bấm Lưu, bật "Bật săn lịch".
+4. Trong Zalo: bật thông báo nhóm và hiện nội dung tin nhắn.
+5. Tắt tối ưu pin cho Săn Lịch và Zalo.
